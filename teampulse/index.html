@@ -27,7 +27,6 @@
         <a href="#answers">What it answers</a>
         <a href="#how">How it works</a>
         <a href="#run">Run it</a>
-        <a href="https://github.com/Luckystrike561/teampulse">GitHub</a>
       </nav>
     </div>
   </header>
@@ -40,7 +39,7 @@
         <p class="lead">Check-ins, stuck pull requests, rankings and habits for the GitHub repositories your team works in. A small self-hosted web app built with Go, templ and htmx.</p>
         <div class="actions">
           <a class="button primary" href="#run">Run it</a>
-          <a class="button" href="https://github.com/Luckystrike561/teampulse#readme">Read the README</a>
+          <a class="button" href="#run">See the settings</a>
         </div>
       </div>
 
@@ -239,7 +238,7 @@
 
     <section class="section" id="run" aria-labelledby="run-title">
       <h2 id="run-title">Run it</h2>
-      <p class="section-lead">You need a GitHub token that can read the repositories, such as <code>gh auth token</code>. Open <code>http://localhost:8080</code> once it runs. The <a href="https://github.com/Luckystrike561/teampulse#readme">README</a> documents every setting.</p>
+      <p class="section-lead">You need a GitHub token that can read the repositories, such as <code>gh auth token</code>. Open <code>http://localhost:8080</code> once it runs. This page documents every setting.</p>
       <div class="grid two">
         <article class="block">
           <h3>From source</h3>
@@ -267,7 +266,7 @@ just run        # falls back to `gh auth token`</code></pre>
         </article>
         <article class="block">
           <h3>Configuration</h3>
-          <p>A YAML file passed with <code>-config</code>, or <code>TEAMPULSE_*</code> variables, which win. Start from <a href="https://github.com/Luckystrike561/teampulse/blob/main/teampulse.example.yaml"><code>teampulse.example.yaml</code></a>.</p>
+          <p>A YAML file passed with <code>-config</code>, or <code>TEAMPULSE_*</code> variables, which win. Start from <code>teampulse.example.yaml</code>.</p>
 <pre tabindex="0"><code>team:
   quiet_working_days: 3
   stuck_after: 24h
@@ -282,7 +281,7 @@ sync:
   <footer class="site-footer">
     <div class="site-footer-inner">
       <p>teampulse is self-hosted: it runs on your machine or server with your own token, and its data stays in your SQLite file.</p>
-      <p>No licence has been published yet. Source on <a href="https://github.com/Luckystrike561/teampulse">GitHub</a>.</p>
+      <p>No licence has been published yet, and the source is not public yet.</p>
     </div>
   </footer>
 </body>
